@@ -24,7 +24,7 @@ services:
     envVars:
       # URL publique de l'API HTTP (jamais l'URL PostgreSQL), terminée par /api.
       - key: API_BASE_URL
-        value: https://gestion-stage-soutenance.onrender.com/api
+        value: https://gestion-stage-soutenance-1.onrender.com/api
     # Toute route inconnue renvoie l'application (navigation côté client).
     routes:
       - type: rewrite
@@ -44,7 +44,7 @@ services:
   # À reproduire dans le tableau de bord Render (Settings du service).
   # ---------------------------------------------------------------------------
   # - type: web
-  #   name: gestion-stage-soutenance
+  #   name: gestion-stage-soutenance-1
   #   runtime: docker
   #   dockerfilePath: ./backend/Dockerfile
   #   dockerContext: .
